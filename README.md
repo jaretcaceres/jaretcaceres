@@ -45,11 +45,11 @@ Todas, con su estado, en [jaret.es/projects/open-source](https://jaret.es/projec
 ## Últimos escritos
 
 <!-- writing:start -->
+- [¿Esto lo has hecho tú?](https://jaret.es/writing/did-you-make-this) · <sub>17 dic 2026</sub>
 - [Unos cascos que no suenen a llamada](https://jaret.es/writing/unos-cascos-que-no-suenen-a-llamada) · <sub>25 oct 2026</sub>
 - [El brillo que se iba al cambiar de escritorio](https://jaret.es/writing/el-brillo-que-se-iba-al-cambiar-de-escritorio) · <sub>20 oct 2026</sub>
 - [Por qué esta web vuelve a Next.js](https://jaret.es/writing/por-que-esta-web-vuelve-a-nextjs) · <sub>20 oct 2026</sub>
 - [Un panel para XDR Boost en la barra de menús](https://jaret.es/writing/un-panel-para-xdr-boost) · <sub>20 oct 2026</sub>
-- [El foco que no se ve en Tailwind CSS v4](https://jaret.es/writing/el-foco-que-no-se-ve) · <sub>5 oct 2026</sub>
 <!-- writing:end -->
 
 <sub>Se actualiza solo cada día desde [el feed de jaret.es](https://jaret.es/feed.json).</sub>
